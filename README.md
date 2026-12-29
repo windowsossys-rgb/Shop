@@ -15,6 +15,9 @@ Websites for small local businesses in Cedar Park, TX — free homepage mockup f
 
 ## Preview
 
+<img src="static/img/fb0c92b4ddd3.svg" width="32%" alt="Sample website photo">
+<img src="static/img/158d2c1c04e7.svg" width="32%" alt="Sample website photo">
+<img src="static/img/6a6ade5efb15.svg" width="32%" alt="Sample website photo">
 
 
 ## Run locally
