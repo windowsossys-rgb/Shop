@@ -1,8 +1,20 @@
 # Nirav Web Studio
 
-Main website (`index.html`) and sample websites (`samples/`) for Nirav Web Studio — websites for small local businesses.
+**Live site:** https://shop.nirav-tech.com/
 
-- `static/img/` — all images (full quality)
-- `static/css/` — stylesheet for each page (`main.css` + one per sample)
+Websites for small local businesses in Cedar Park, TX — free homepage mockup first, Launch sites from $399, Business sites from $999.
 
-Samples are fictional concept sites: restaurant, plumbing, electrical, barber, café, dentist, tutoring, gym, salon, and retail shop.
+## What's in here
+
+- `index.html` — main Nirav Web Studio website
+- `samples/` — 10 fictional concept sample sites (restaurant, plumbing, electrical, barber, café, dentist, tutoring, gym, salon, retail shop)
+- `static/css/` — stylesheet for each page
+- `static/img/` — images
+- `404.html`, `robots.txt`, `sitemap.xml`, `favicon.svg` — site plumbing
+
+## Run locally
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
