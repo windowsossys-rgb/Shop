@@ -9,7 +9,7 @@
 <header><div class="wrap nav"><div class="logo">IRON<span>PULSE</span></div>
 <nav class="links"><a href="#plans">Membership</a><a href="#classes">Classes</a><a href="#trainers">Trainers</a><a href="#facilities">Facilities</a><a class="cta" href="#trial">Free trial</a></nav></div></header>
 
-<div class="hero"><img class="bg" src="../static/img/bbd85be26272.svg" alt="Athlete deadlifting a loaded barbell in a dark modern gym">
+<div class="hero"><img loading="lazy" class="bg" src="../static/img/bbd85be26272.svg" alt="Athlete deadlifting a loaded barbell in a dark modern gym">
 <div class="wrap hero-in"><div class="eyebrow">Strength · Conditioning · Community</div>
 <h1>SHOW UP.<br><em>GET STRONGER.</em></h1>
 <p class="lede">Coached lifting, high-energy classes, and a floor full of equipment — with memberships that fit how often you actually train. First workout is on us.</p>
@@ -32,7 +32,7 @@
 <div class="filters" id="filters">
 <button class="on" data-f="all">All classes</button><button data-f="strength">Strength</button><button data-f="cardio">Cardio</button><button data-f="mobility">Mobility</button><button data-f="hiit">HIIT</button></div>
 <div class="sched" id="sched"></div>
-<div class="split" style="margin-top:44px"><img src="../static/img/9c97be8a0554.svg" alt="Group cycling class riding stationary bikes in a studio">
+<div class="split" style="margin-top:44px"><img loading="lazy" src="../static/img/9c97be8a0554.svg" alt="Group cycling class riding stationary bikes in a studio">
 <div><h2 style="font-size:38px">FIRST CLASS NERVOUS?</h2><p class="sub">Every class lists its intensity and coach up front, and beginners get a quick setup tour before the music starts. That one reassuring paragraph is often the difference between a visitor and a member.</p><a class="cta" href="#trial" style="margin-top:14px">Try a class free</a></div></div>
 </div></section>
 
@@ -44,7 +44,7 @@
 <article class="trainer"><div class="avatar">SL</div><h3>Sofia L. <small style="color:#8f9681">(sample)</small></h3><p><b style="color:#c9f31d">Mobility &amp; recovery</b><br>Yoga-flow and mobility work that keeps lifters lifting — hips, shoulders, and everything in between.</p></article>
 </div>
 <div class="split" style="margin-top:44px"><div><h2 style="font-size:38px">COACHING, NOT JUST EQUIPMENT</h2><p class="sub">Anyone can buy machines. What members renew for is a coach who knows their name and their next goal — so the website sells the coaching first and the equipment second.</p></div>
-<img src="../static/img/efcc014703b0.svg" alt="Trainer coaching a member through a dumbbell press"></div>
+<img loading="lazy" src="../static/img/efcc014703b0.svg" alt="Trainer coaching a member through a dumbbell press"></div>
 </div></section>
 
 <section id="facilities" style="background:#0e100c"><div class="wrap"><div class="eyebrow">The space</div><h2>EVERYTHING UNDER ONE ROOF</h2>
@@ -74,30 +74,4 @@
 <footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;width:100%">
 <span>IRONPULSE FITNESS — fictional concept sample</span><span>Designed by Nirav Web Studio · No real contact details — add yours when you launch</span></div></footer>
 
-<script>
-var classes=[
-["6:00 AM","Iron Strength","strength","Maya K. · 60 min","HIGH"],
-["7:15 AM","Sunrise Spin","cardio","Devon R. · 45 min","MED"],
-["12:15 PM","Lunch Express HIIT","hiit","Devon R. · 30 min","HIGH"],
-["5:30 PM","Barbell Club","strength","Maya K. · 75 min","HIGH"],
-["6:45 PM","Pulse Ride","cardio","Sofia L. · 45 min","MED"],
-["7:30 PM","Mobility & Flow","mobility","Sofia L. · 50 min","LOW"],
-["8:15 PM","Core Finisher","hiit","Devon R. · 25 min","MED"],
-["9:00 AM","Weekend Warrior","strength","Maya K. · 60 min","MED"]];
-var sched=document.getElementById('sched');
-function render(f){sched.innerHTML=classes.filter(function(c){return f==='all'||c[2]===f}).map(function(c){
-return '<article class="cls"><div class="time">'+c[0]+'</div><div><h3>'+c[1]+'</h3><p>'+c[3]+'</p></div><span class="int">'+c[4]+'</span></article>'}).join('')||'<p class="sub">No classes in this style today.</p>'}
-render('all');
-document.getElementById('filters').addEventListener('click',function(e){if(e.target.tagName!=='BUTTON')return;
-document.querySelectorAll('#filters button').forEach(function(b){b.classList.remove('on')});e.target.classList.add('on');render(e.target.dataset.f)});
-document.querySelectorAll('.toggle button').forEach(function(b){b.addEventListener('click',function(){
-document.querySelectorAll('.toggle button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
-document.querySelectorAll('.price').forEach(function(p){p.innerHTML=(b.dataset.bill==='annual'?p.dataset.a:p.dataset.m)+'<small>/month</small>'});
-document.getElementById('planNote').textContent=b.dataset.bill==='annual'?'Annual billing shown per month. Sample prices only.':'Monthly billing, no lock-in. Sample prices only.'})});
-document.querySelectorAll('[data-plan]').forEach(function(b){b.addEventListener('click',function(){
-document.getElementById('planSelect').value=b.dataset.plan;document.getElementById('trial').scrollIntoView({behavior:'smooth'})})});
-document.getElementById('trialForm').addEventListener('submit',function(e){e.preventDefault();
-var d=new FormData(e.target),r=document.getElementById('result');r.style.display='block';var esc=function(v){return String(v).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-r.innerHTML='<b>Trial pass ready (demo)</b><br>'+esc(d.get('name'))+' — goal: '+esc(d.get('goal'))+'<br>Plan interest: '+esc(d.get('plan'))+' · Best time: '+esc(d.get('day'))+'<br><span style="color:#aeb59e">On a live site the gym would now email your pass and book your tour. This sample sent nothing.</span>';
-r.scrollIntoView({behavior:'smooth',block:'center'})});
-</script></body></html>
+<script src="../static/js/gym.js"></script></body></html>

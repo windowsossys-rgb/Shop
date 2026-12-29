@@ -9,8 +9,13 @@ Websites for small local businesses in Cedar Park, TX — free homepage mockup f
 - `index.html` — main Nirav Web Studio website
 - `samples/` — 10 fictional concept sample sites (restaurant, plumbing, electrical, barber, café, dentist, tutoring, gym, salon, retail shop)
 - `static/css/` — stylesheet for each page
+- `static/js/` — JavaScript for each page
 - `static/img/` — images
 - `404.html`, `robots.txt`, `sitemap.xml`, `favicon.svg` — site plumbing
+
+## Preview
+
+
 
 ## Run locally
 
